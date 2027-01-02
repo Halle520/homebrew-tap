@@ -1,6 +1,6 @@
-# WodCab 1.0.0-beta.1
+# WodCab 1.0.0-beta.2
 
-Sổ tay từ vựng trên thanh menu cho **macOS 14 trở lên**, hỗ trợ Apple Silicon và Intel. Bản thử nghiệm miễn phí. Donate là tùy chọn. Dịch tự động cần macOS 15 trở lên và gói ngôn ngữ tương thích. Trên macOS 14, bạn có thể tự nhập nghĩa tiếng Việt.
+Sổ tay từ vựng trên thanh menu cho **macOS 14 trở lên**, hỗ trợ Apple Silicon và Intel. Bản thử nghiệm miễn phí. Donate là tùy chọn. Dịch tự động cần macOS 15 trở lên và gói ngôn ngữ tương thích. Trên macOS 14, bạn có thể tự nhập nghĩa.
 
 ## Cài bằng Homebrew
 
@@ -13,16 +13,33 @@ brew install --cask halle520/tap/wodcab
 
 Nếu Homebrew yêu cầu xác nhận độ tin cậy, chỉ sau khi xem cask, chạy `brew trust --cask halle520/tap/wodcab` rồi lặp lại lệnh cài. Homebrew tự kiểm tra SHA-256. Nếu kiểm tra thất bại, hãy dừng cài đặt.
 
+## Nâng cấp từ beta.1
+
+Sao lưu thư viện, lưu bản nháp rồi chọn **Thoát WodCab** từ thanh menu. Sau đó chạy
+
+```sh
+brew update
+brew upgrade --cask halle520/tap/wodcab
+```
+
+## Có gì mới
+
+- Đổi giao diện Anh, Nhật, Việt trong Cài đặt. Chọn ngôn ngữ nguồn và đích riêng hoặc tự nhận diện nguồn.
+- Thử mẫu ngoại tuyến không cần cấp quyền. Khi OCR không nhận ra từ, thông báo tự đóng sau 3 giây nếu bạn chưa tương tác. Có thể nhấn Esc, quét lại hoặc dán chữ.
+- Nghe bằng giọng đọc trên máy. Một số từ tiếng Anh có cách đọc theo ngữ cảnh và ghi chú nghĩa riêng. Giọng hệ thống có thể chọn cách đọc khác.
+- Kiểm tra từ trùng, chọn lưu ngữ cảnh và ôn theo lịch. Bật số mục đến hạn trên thanh menu nếu cần.
+- Xác nhận trước khi chuyển nội dung sang GitHub và có thể xóa bản nháp trên máy.
+
 ## Cài từ ZIP
 
-Tải [ZIP Universal](https://github.com/Halle520/homebrew-tap/releases/download/v1.0.0-beta.1/WodCab-1.0.0-beta.1-macOS-universal.zip) và [SHA256SUMS](https://github.com/Halle520/homebrew-tap/releases/download/v1.0.0-beta.1/SHA256SUMS) vào Downloads, giữ nguyên tên tệp rồi chạy trong Terminal.
+Tải [ZIP Universal](https://github.com/Halle520/homebrew-tap/releases/download/v1.0.0-beta.2/WodCab-1.0.0-beta.2-macOS-universal.zip) và [SHA256SUMS](https://github.com/Halle520/homebrew-tap/releases/download/v1.0.0-beta.2/SHA256SUMS) vào Downloads, giữ nguyên tên tệp rồi chạy trong Terminal.
 
 ```sh
 cd ~/Downloads
 shasum -a 256 -c SHA256SUMS
 ```
 
-SHA-256 của ZIP là `1b1c3d0e2f10760582da435977f7dab0f23e2b587d3716a07b4d737c51953214`. Chỉ giải nén khi kết quả là `OK` và mã khớp. Kéo WodCab.app vào Applications.
+SHA-256 của ZIP là `e4cd0fceba5b1f046b26978cc1a15530d7e8b2b0c3785c0a7a8b198dab2dede0`. Chỉ giải nén khi kết quả là `OK` và mã khớp. Kéo WodCab.app vào Applications.
 
 ## Mở lần đầu
 
