@@ -1,6 +1,6 @@
 cask "wodcab" do
   version "1.0.0"
-  sha256 "dd8456dcb9744cae05386b52b3e682561128861d4184ee89dc38e212025c4a60"
+  sha256 "8ad055d74353ec274db87f966323ad6955abe91a4455686bf390508ff6c9acfd"
 
   url "https://github.com/Halle520/homebrew-tap/releases/download/v#{version}/WodCab-#{version}-macOS.dmg"
   name "WodCab"
