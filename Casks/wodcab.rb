@@ -1,8 +1,8 @@
 cask "wodcab" do
-  version "1.0.0-beta.3"
-  sha256 "3703418305953a8da8247c96940ed14ba732552183c72b394c0aa4cc656e3c33"
+  version "1.0.0"
+  sha256 "e938542f5b65a6c3c5171ccae650a46546bbb7b53acee24553a83954db8ebb0d"
 
-  url "https://github.com/Halle520/homebrew-tap/releases/download/v#{version}/WodCab-#{version}-macOS-universal.zip"
+  url "https://github.com/Halle520/homebrew-tap/releases/download/v#{version}/WodCab-#{version}-macOS.dmg"
   name "WodCab"
   desc "Menu bar vocabulary notebook with on-device lookup and review"
   homepage "https://github.com/Halle520/homebrew-tap"
